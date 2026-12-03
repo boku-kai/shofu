@@ -1,0 +1,25 @@
+{
+ "id": "w035",
+ "title": "書譜",
+ "yomi": "しょふ",
+ "aliases": [],
+ "writer": "孫過庭",
+ "writerYomi": "そんかてい",
+ "script": "草書",
+ "era": "唐",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "孫過庭書譜 (上下)",
+   "kind": "",
+   "holder": "",
+   "source": "showa-shinsen",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1151211_%E6%98%AD%E5%92%8C%E6%96%B0%E9%81%B8%E7%A2%91%E6%B3%95%E5%B8%96%E5%A4%A7%E8%A6%B3_%E7%AC%AC2%E8%BC%AF_%E7%AC%AC3%E5%B7%BB.pdf",
+   "images": "上・下 2 冊",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
